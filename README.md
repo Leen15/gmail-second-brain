@@ -149,3 +149,7 @@ Saved facts are recorded in `review/saved.txt`, so an interrupted run can be res
 ## 8. Clean up
 
 When you are done, delete `review/threads/` and `review/attachments/` from the data folder and revoke the access at https://myaccount.google.com/permissions.
+
+## License
+
+[MIT](LICENSE)
