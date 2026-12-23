@@ -1,0 +1,26 @@
+{
+  "topics": {
+    "family": "relatives, partner, children, family events",
+    "relationships": "friends and other important people",
+    "home": "houses, moves, renovations, utilities contracts",
+    "health": "general health information",
+    "education": "school, university, courses, certifications",
+    "career": "jobs, roles, employers, salary",
+    "business": "own companies, clients, partnerships",
+    "finance": "banks, loans, insurance, large expenses",
+    "investing": "investments, brokers, pension funds",
+    "tax": "tax returns, accountants, tax position",
+    "travel": "significant trips",
+    "cars": "vehicles owned or leased",
+    "hobbies": "interests, sports, personal projects",
+    "technology": "devices, software and services used over time",
+    "preferences": "stable tastes and ways of doing things",
+    "goals": "long-term plans and decisions"
+  },
+  "people": {
+    "jane-doe": "example: sister"
+  },
+  "projects": {
+    "example-startup": "example: company founded in 2015"
+  }
+}

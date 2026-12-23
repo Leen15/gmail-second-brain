@@ -1,0 +1,14 @@
+# Personal data, configuration and credentials must never be committed
+/data/
+/rules.json
+/tags.json
+credentials*.json
+client_secret*.json
+*token*.json
+*.jsonl
+*.csv
+*.tsv
+!selection.example.tsv
+.venv/
+__pycache__/
+.DS_Store

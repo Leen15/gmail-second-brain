@@ -1,0 +1,3 @@
+# label	gmail query	max threads
+family	{from:name@example.com to:name@example.com}	12
+house-purchase	subject:notary	5

@@ -1,0 +1,8 @@
+{
+  "ask_threshold": 60,
+  "rules": [
+    {"pattern": "@example-company\\.com$", "decision": "exclude", "reason": "work operations"},
+    {"pattern": "^john\\.doe@example\\.com$", "decision": "keep", "reason": "friend"},
+    {"pattern": "@example-shop\\.com$", "decision": "noise", "reason": "online orders"}
+  ]
+}
